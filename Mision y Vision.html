@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mision y Vision - Liceo Eduardo Mathias Lossada</title>
+    <link rel="icon" href="images/logo mathias-Photoroom.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/estilo mision.css">
+    <script src="https://kit.fontawesome.com/887a835504.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="menu">
+        <section class="menu__container">
+            <div class="nav__logo">
+                <img src="./images/logo mathias-Photoroom.png" alt="">
+            <h1 class="menu__logo">Liceo Eduardo Mathias Lossada</h1>
+        </div>
+
+            <ul class="menu__links">
+                <li class="menu__item">
+                    <a href="index.html" class="menu__link">Inicio</a>
+                </li>
+    
+                <li class="menu__item menu__item--show">
+                    <a href="#" class="menu__link">Quienes somos</a>
+    
+                    <ul class="menu__nesting">
+                        <li class="menu__inside">
+                            <a href="Historia.html" class="menu__link menu__link--inside">Historia</a>
+                        </li>
+                        <li class="menu__inside">
+                            <a href="Mision y Vision.html" class="menu__link menu__link--inside">Mision y vision</a>
+                        </li>
+                    </ul>
+                </li>
+    
+                <li class="menu__item  menu__item--show">
+                  <a href="#" class="menu__link1">Informate</a>
+  
+                  <ul class="menu__nesting">
+                      <li class="menu__inside">
+                          <a href="Actualidad.html" class="menu__link1 menu__link--inside3">Actualidad</a>
+                      </li>
+                      <li class="menu__inside">
+                          <a href="Cultura.html" class="menu__link1 menu__link--inside3">Cultura</a>
+                      </li>
+                      <li class="menu__inside">
+                          <a href="Plantel.html" class="menu__link1 menu__link--inside3">Plantel</a>
+                      </li>
+                  </ul>
+              </li>
+    
+                <li class="menu__item">
+                    <a href="Contacto.html" class="menu__link">Contacto</a>
+                </li>
+    
+            </ul>
+
+            <div class="menu__hamburguer">
+                <img src="images/menu.svg" class="menu__img">
+            </div>
+        </section>
+
+      
+    </nav>
+
+
+<!-- Línea roja divisoria -->
+<div class="divisor-rojo"></div>
+
+<div class="foto" style="
+  background-image: url('images/Mision y vision2.png');">
+</div>
+
+<div class="contenido">
+<section class="cards-container">
+  <div class="card mission">
+    <h2>Misión</h2>
+    <p>Formar ciudadanos íntegros, críticos y comprometidos con su entorno, a través de una educación de calidad que promueva valores, conocimientos y habilidades para la vida.</p>
+  </div>
+
+  <div class="card vision">
+    <h2>Visión</h2>
+    <p>Ser una institución educativa reconocida por su excelencia académica, innovación pedagógica y compromiso con el desarrollo integral de sus estudiantes.</p>
+  </div>
+</section>
+
+
+
+<section class="organigrama-section">
+  <div class="organigrama-header">
+    <h2><span class="icon">&#128203;</span> Organigrama Institucional</h2>
+    <p class="subtext">Estructura organizativa que guía nuestra misión educativa</p>
+  </div>
+  <div class="organigrama-wrapper">
+    <img src="images/organigrama.png" alt="Organigrama institucional" class="organigrama-img" />
+  </div>
+  <div class="download-button">
+    <a href="docs/Organigrama Mathias.pdf" download class="btn-download">
+      Descargar Organigrama en PDF
+    </a>
+  </div>
+</section>
+</div>
+
+
+
+  <footer class="footer">
+        <ul class="social-icon">
+          <li class="icon-elem">
+            <a href="https://www.instagram.com/jdvegas14/" class="icon">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+          <li class="icon-elem">
+            <a href="https://wa.me/+584146901837" class="icon">
+              <ion-icon name="logo-whatsapp"></ion-icon>
+            </a>
+          </li>
+          <li class="icon-elem">
+            <a href="https://www.facebook.com/jose.vegas.7146557" class="icon">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+          <li class="icon-elem">
+            <a href="mailto:jdvegas14@gmail.com" class="icon">
+              <ion-icon name="mail-outline"></ion-icon>
+            </a>
+          </li>
+        </ul>
+
+        <ul class="menu3">
+          <li class="menu-elem">
+            <a href="index.html" class="menu-icon"> Inicio </a>
+          </li>
+          <li class="menu-elem">
+            <a href="Quienes somos.html" class="menu-icon"> Quienes somos </a>
+          </li>
+          <li class="menu-elem">
+            <a href="Informate.html" class="menu-icon"> Informate </a>
+          </li>
+          <li class="menu-elem">
+            <a href="contacto.html" class="menu-icon"> Contacto </a>
+          </li>
+        </ul>
+        <p class="text">@2025   | Todos los derechos reservados</p>
+      </footer>
+
+
+       <script>
+    function toggleText(id) {
+      const section = document.getElementById(id);
+      const paragraph = section.querySelector('p');
+      const button = section.querySelector('button');
+
+      if (paragraph.style.display === 'none') {
+        paragraph.style.display = 'block';
+        button.textContent = 'Ver menos';
+      } else {
+        paragraph.style.display = 'none';
+        button.textContent = 'Ver más';
+      }
+    }
+  </script>
+      <script
+        type="module"
+        src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+      ></script>
+      <script
+        nomodule
+        src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+      ></script>
+
+      <script>
+  const downloadBtn = document.querySelector('.btn-download');
+
+  downloadBtn.addEventListener('click', function () {
+    const originalText = this.innerHTML;
+    this.innerHTML = '<span class="spinner"></span> Descargando…';
+
+    setTimeout(() => {
+      this.innerHTML = originalText;
+    }, 1500); // duración del mensaje en milisegundos
+  });
+</script>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
